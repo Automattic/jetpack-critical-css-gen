@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Update package dependencies.
 
+### Fixed
+- Speed up deduplication for deeply nested stylesheets with cascade layers.
+
 ## [2.1.3] - 2026-12-01
 ### Changed
 - Update package dependencies. [#55595]
