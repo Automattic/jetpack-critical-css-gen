@@ -23,7 +23,7 @@ export declare class CSSFileSet {
      * Add a set of CSS URLs from an HTML page to this set.
      *
      * @param {string} page        - URL of the page the CSS URLs were found on.
-     * @param {object} cssIncludes - Included CSS Files. Keyed by URL.
+     * @param {object} cssIncludes - Included CSS Files. Keyed by URL, in the page's link order.
      */
     addMultiple(page: string, cssIncludes: {
         [url: string]: {

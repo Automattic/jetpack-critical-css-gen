@@ -13,6 +13,7 @@ This is an alpha version! The changes listed here are not final.
 - Update package dependencies.
 
 ### Fixed
+- Preserve stylesheet order in Critical CSS to reduce layout shifts during loading.
 - Speed up deduplication for deeply nested stylesheets with cascade layers.
 
 ## [2.1.3] - 2026-12-01
