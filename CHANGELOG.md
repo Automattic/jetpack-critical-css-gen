@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Update dependencies.
 
+### Fixed
+- Preserve negated media queries that can match screens and ignore `print` and `screen` feature values when identifying media types.
+
 ## [2.1.4] - 2026-12-08
 ### Changed
 - Update package dependencies.

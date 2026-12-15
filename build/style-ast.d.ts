@@ -75,7 +75,7 @@ export declare class StyleAST {
      */
     pruneComments(): void;
     /**
-     * Remove media queries that only apply to print.
+     * Remove media queries that cannot match screens.
      */
     pruneMediaQueries(): void;
     /**
